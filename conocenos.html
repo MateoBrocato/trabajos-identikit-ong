@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marea Limpia - Conocenos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Copse&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+        * { 
+            margin: 0;
+            padding: 0; 
+            box-sizing: border-box; 
+            vertical-align: top; 
+        }
+
+        body {
+            background-image: url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-family: "Roboto Condensed", sans-serif;
+            color: #0a192f;
+        }
+
+        a { text-decoration: none; color: inherit; }
+
+        header { 
+            background-color: #0a192f; 
+            position: sticky; 
+            top: 0; 
+            z-index: 100; 
+            padding: 10px 4%;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        nav li { 
+            display: inline-block; 
+        }
+
+        .nav-item {
+            color: #ffffff;
+            padding: 10px 24px;
+            border-radius: 30px;
+            font-family: "Copse", system-ui;
+            font-weight: 400;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.25s ease;
+        }
+
+        .nav-item:hover, .nav-item.activo { 
+            background-color: #0288d1; 
+            border-color: #4fc3f7;
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        main { 
+            flex: 1; 
+        }
+
+        .contenedor { 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            padding: 40px 4%; 
+        }
+
+        .seccion-oscura {
+            background-color: rgba(10, 25, 47, 0.92); 
+            color: #ffffff;
+            border-radius: 16px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .titulo-seccion-claro {
+            font-family: "Copse", system-ui;
+            font-size: 2.2rem;
+            margin-bottom: 24px;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .texto-bloque {
+            font-family: "Roboto Condensed", sans-serif;
+            font-size: 1.15rem;
+            line-height: 1.7;
+            color: #b4c6ef;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .mv-grid { 
+            display: grid; 
+            grid-template-columns: repeat(2, 1fr); 
+            gap: 25px; 
+            margin-top: 30px; 
+        }
+
+        .mv-card { 
+            background-color: #0a192f; 
+            border-radius: 12px; 
+            padding: 35px 25px; 
+            text-align: center; 
+            border: 1px solid rgba(2, 136, 209, 0.4); 
+        }
+
+        .mv-icono { 
+            font-size: 2.8rem; 
+            margin-bottom: 15px; 
+            display: block; 
+            color: #4fc3f7;
+        }
+
+        .mv-titulo { 
+            font-family: "Copse", system-ui; 
+            font-size: 1.5rem; 
+            color: #ffffff; 
+            margin-bottom: 12px; 
+        }
+
+        .mv-texto { 
+            font-family: "Roboto Condensed", sans-serif; 
+            color: #b4c6ef; 
+            font-size: 1.05rem; 
+            line-height: 1.6; 
+        }
+
+        .valores-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .valor-item {
+            background-color: rgba(2, 136, 209, 0.15);
+            border-left: 4px solid #4fc3f7;
+            padding: 25px;
+            border-radius: 0 12px 12px 0;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            border-right: 1px solid rgba(255,255,255,0.05);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .valor-titulo {
+            font-family: "Copse", system-ui;
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin-bottom: 12px;
+        }
+
+        .valor-texto {
+            font-family: "Roboto Condensed", sans-serif;
+            color: #b4c6ef;
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        footer { 
+            background-color: #0a192f; 
+            color: #ffffff; 
+            padding: 50px 4% 30px; 
+            border-top: 4px solid #0288d1; 
+        }
+
+        .footer-grid { 
+            display: grid; 
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 40px; 
+            max-width: 1200px; 
+            margin: 0 auto 30px; 
+        }
+
+        .footer-col {
+            background-color: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(2, 136, 209, 0.3);
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        .footer-col h3 { 
+            font-family: "Copse", system-ui; 
+            color: #ffffff; 
+            margin-bottom: 16px; 
+            border-bottom: 2px solid #0288d1; 
+            padding-bottom: 8px; 
+            font-size: 1.3rem;
+        }
+
+        .footer-col p {
+            font-family: "Roboto Condensed", sans-serif; 
+            font-size: 1rem; 
+            line-height: 1.6;
+            color: #ffffff;
+        }
+
+        .footer-col ul { 
+            list-style: none; 
+        }
+
+        .footer-col ul li { 
+            display: block; 
+            margin-bottom: 10px;
+            font-family: "Roboto Condensed", sans-serif; 
+            font-size: 1.05rem;
+            color: #ffffff;
+        }
+
+        .footer-col ul li a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.2s;
+        }
+
+        .footer-col ul li a:hover { 
+            color: #4fc3f7; 
+            transform: translateX(4px);
+        }
+
+        .footer-info-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+            font-family: "Roboto Condensed", sans-serif;
+            font-size: 1rem;
+        }
+
+        .footer-info-item i {
+            color: #4fc3f7;
+            font-size: 1.1rem;
+            width: 20px;
+            text-align: center;
+        }
+
+        .footer-bottom { 
+            text-align: center; 
+            border-top: 1px solid rgba(2, 136, 209, 0.2); 
+            padding-top: 25px; 
+            font-family: "Roboto Condensed", sans-serif; 
+            font-size: 0.95rem; 
+            color: #ffffff; 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        @media (max-width: 768px) {
+            nav ul { flex-direction: column; width: 100%; gap: 10px; }
+            nav li { width: 100%; }
+            .nav-item { justify-content: center; }
+            .mv-grid, .valores-grid, .footer-grid { grid-template-columns: 1fr; gap: 20px; }
+            .seccion-oscura { padding: 25px 20px; }
+        }
+
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="inicio.html" class="nav-item">Inicio</a></li>
+                <li><a href="conocenos.html" class="nav-item activo">Conocenos <i class="fa-solid fa-dolphin"></i></a></li>
+                <li><a href="proyectos.html" class="nav-item">Proyectos <i class="fa-solid fa-droplet"></i></a></li>
+                <li><a href="contacto.html" class="nav-item">Contacto</a></li>
+                <li><a href="donaciones.html" class="nav-item">Donar Acá <i class="fa-solid fa-heart"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="seccion-oscura">
+            <h2 class="titulo-seccion-claro">Quiénes Somos🧐</h2>
+            <p class="texto-bloque">Nacimos de la profunda necesidad de dar una respuesta activa e inmediata ante la creciente crisis ambiental que sufren nuestros mares. En Marea Limpia nos une una convicción inquebrantable: proteger el océano y a todas las especies que dependen de él.</p>
+            <p class="texto-bloque">Somos un equipo con multiples labores compuesto por biólogos marinos, buzos profesionales, técnicos ambientales y una gran red de voluntarios comprometidos con el territorio en la Costa Argentina. Juntos combinamos la investigación científica con la acción directa en las playas y fondos marinos.</p>
+        </section>
+
+        <section class="seccion-oscura">
+            <div class="mv-grid">
+                <div class="mv-card">
+                    <i class="fa-solid fa-eye mv-icono"></i>
+                    <h3 class="mv-titulo">Nuestra Misión</h3>
+                    <p class="mv-texto">Preservar y restaurar la biodiversidad de los ecosistemas acuáticos mediante operativos constantes de limpieza, rehabilitation de fauna en peligro y concientización social colectiva.</p>
+                </div>
+                <div class="mv-card">
+                    <i class="fa-solid fa-earth-americas mv-icono"></i>
+                    <h3 class="mv-titulo">Nuestra Visión</h3>
+                    <p class="mv-texto">Aspiramos a consolidar comunidades costeras plenamente integradas en el cuidado del medioambiente, logrando que las futuras generaciones disfruten de océanos sanos, puros y libres de contaminación.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion-oscura">
+            <h2 class="titulo-seccion-claro">Nuestros Valores💪🏼</h2>
+            <div class="valores-grid">
+                <div class="valor-item">
+                    <h4 class="valor-titulo">Compromiso Real</h4>
+                    <p class="valor-texto">No nos quedamos en las palabras. Nos equipamos y actuamos de cara al mar cada día.</p>
+                </div>
+                <div class="valor-item">
+                    <h4 class="valor-titulo">Coherencia ambiental</h4>
+                    <p class="valor-texto">Compromiso absoluto de que cada acción sea sostenible y de imapacto cero.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Marea Limpia</h3>
+                <p>Organización no gubernamental dedicada a la protección, rescate y conservación de la fauna marina y los ecosistemas acuáticos. Trabajamos por océanos más limpios y llenos de vida.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Navegación</h3>
+                <ul>
+                    <li><a href="inicio.html">Inicio</a></li>
+                    <li><a href="conocenos.html">Conocenos</a></li>
+                    <li><a href="proyectos.html">Proyectos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="donaciones.html">Donar</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contacto</h3>
+                <div class="footer-info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Mail: info@marealimpia.org</span>
+                </div>
+                <div class="footer-info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Ubicación: Mar del Plata, Argentina</span>
+                </div>
+                <div class="footer-info-item">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span>Instagram: @marealimpia_ok</span>
+                </div>
+                <div class="footer-info-item">
+                    <i class="fa-brands fa-x-twitter"></i>
+                    <span>X: @marealimpia_ok</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <i class="fa-regular fa-copyright"></i> <span>2026 Marea Limpia — Todos los derechos reservados.</span>
+        </div>
+    </footer>
+
+</body>
+</html>

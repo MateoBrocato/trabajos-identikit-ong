@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia - Nivel 3</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/741/741407.png" type="image/png">
+    <link rel="stylesheet" href="../estilos.css">
+    <style>
+        .banner-rojo {
+            background-color: #ff0000;
+            width: 100vw;
+            position: center;
+            left: 50%;
+            right: 50%;
+            margin-left: -50vw;
+            margin-right: -50vw;
+            padding: 20px 0;
+            margin-bottom: 20px;
+        }
+        .banner-rojo h1 {
+            margin: 0;
+            color: #ffffff;
+            font-family: sans-serif;
+        }
+        .contenedor-trivia {
+            max-width: 600px;
+            margin: 40px auto;
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+            border-top: 4px solid #ff0000;
+            text-align: left;
+        }
+        .imagen-pregunta {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid #333;
+            margin-bottom: 20px;
+        }
+        .pregunta {
+            color: #ffffff;
+            font-family: sans-serif;
+            font-size: 1.25rem;
+            margin-top: 0;
+            margin-bottom: 25px;
+            line-height: 1.4;
+        }
+        .opciones-lista {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .btn-opcion {
+            display: block;
+            background-color: #111111;
+            color: #ffffff;
+            text-decoration: none;
+            border: 1px solid #333;
+            padding: 15px 20px;
+            border-radius: 6px;
+            font-family: sans-serif;
+            font-size: 1rem;
+            transition: all 0.2s ease;
+        }
+        .btn-opcion:hover {
+            border-color: #ff0000;
+            background-color: #151515;
+        }
+    </style>
+</head>
+
+<body>
+
+    <ul class="nav">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../about.html">Sobre mi</a></li>
+        <li><a href="../tablas.html">Tabla</a></li>
+        <li><a href="trivia.html">Trivia</a></li>
+        <li><a href="../lista.html">Lista</a></li>
+        <li><a href="../playlist/playlist1.html">Playlist</a></li>
+    </ul>
+
+    <center>
+        <section id="juego-trivia">
+
+            <div class="banner-rojo">
+                <h1>Trivia: Nivel 3</h1>
+            </div>
+
+            <div class="contenedor-trivia">
+                <img class="imagen-pregunta" src="../imagenes/logo lamborghini.avif" alt="Lamborghini Logo">
+
+                <p class="pregunta">3. ¿Por qué casi todos los autos de Lamborghini (como Miura, Diablo, Murciélago o Aventador) llevan nombres relacionados con toros salvajes?</p>
+                
+                <div class="opciones-lista">
+                    <a href="correcto3.html" class="btn-opcion">A) Ferruccio Lamborghini era un apasionado del mundo de la tauromaquia y su signo del zodíaco era Tauro.</a>
+                    <a href="incorrecto3.html" class="btn-opcion">B) Fue una estrategia de marketing sugerida por el gobierno italiano para representar la fuerza del país.</a>
+                    <a href="incorrecto3.html" class="btn-opcion">C) El primer prototipo de la marca fue diseñado en una finca ganadera de España.</a>
+                </div>
+            </div>
+
+            <blockquote style="width: 80%; max-width: 800px; margin: 40px auto; box-sizing: border-box;">
+                "El toro es un animal noble, fuerte y agresivo. Es el reflejo perfecto de lo que debe ser nuestro motor."
+            </blockquote>
+            <div class="footer">
+        <p>Hecho por Brocato Mateo <br>
+            copyright 2026 &copy <br></p>
+    </div>
+
+        </section>
+    </center>
+
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Navegación</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .banner-rojo {
+            background-color: #ff0000;
+            width: 100vw;
+            position: center;
+            left: 50%;
+            right: 50%;
+            margin-left: -50vw;
+            margin-right: -50vw;
+            padding: 20px 0;
+            margin-bottom: 20px;
+        }
+        .banner-rojo h1 {
+            margin: 0;
+            color: #ffffff;
+            font-family: sans-serif;
+        }
+        .panel-botones {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 10px;
+        }
+        .boton-menu {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #1a1a1a;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 25px;
+            font-family: sans-serif;
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 8px;
+            border: 2px solid #333;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        .boton-menu:hover {
+            background-color: #ff0000;
+            border-color: #ff0000;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(255, 0, 0, 0.4);
+        }
+    </style>
+</head>
+
+<body>
+   
+    <ul class="nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Sobre mi</a></li>
+        <li><a href="tablas.html">Tabla</a></li>
+        <li><a href="trivia/trivia.html">Trivia</a></li>
+        <li><a href="lista.html">Lista</a></li>
+        <li><a href="playlist/playlist1.html">Playlist</a></li>
+    </ul>
+
+    <center>
+        <section id="menu-principal">
+
+            <div class="banner-rojo">
+                <h1>Menú del Sitio Web</h1>
+            </div>
+
+            <h2 style="text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px; max-width: 800px; margin: 20px auto; font-family: sans-serif; line-height: 1.6;"> 
+                Seleccioná cualquier sección para navegar dentro de la página web.
+            </h2>
+
+            <div class="panel-botones">
+                <a href="index.html" class="boton-menu">Inicio</a>
+                <a href="about.html" class="boton-menu">Sobre Mí</a>
+                <a href="tablas.html" class="boton-menu">Tabla</a>
+                <a href="trivia/trivia.html" class="boton-menu">Trivia</a>
+                <a href="lista.html" class="boton-menu">Lista</a>
+                <a href="playlist/playlist1.html" class="boton-menu">Playlist</a>
+            </div>
+
+            <blockquote style="width: 80%; max-width: 800px; margin: 20px auto; box-sizing: border-box;">
+                "Para ganar, primero tenés que llegar."
+            </blockquote>
+<div class="footer">
+        <p>Hecho por Brocato Mateo <br>
+            copyright 2026 &copy <br></p>
+    </div>
+        </section>
+    </center>
+
+</body>
+
+</html>

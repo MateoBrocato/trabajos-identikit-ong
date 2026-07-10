@@ -1,0 +1,220 @@
+CSS
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111111;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; 
+}
+
+.nav {
+    list-style-type: none;
+    margin: 0;
+    padding: 20px;
+    background-color: #000000;
+    text-align: center;
+    border-bottom: 3px solid #d4af37;
+}
+
+.nav li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.nav li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav li a:hover {
+    color: #ff0000;
+}
+
+center {
+    padding: 40px 20px;
+}
+
+#principal {
+    max-width: 800px;
+    margin-bottom: 40px;
+}
+
+h1 {
+    color: #ff0000;
+    font-size: 50px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+h2 {
+    color: #cccccc;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+#portada {
+    border: 3px solid #ffffff;
+    border-radius: 8px;
+    margin: 15px;
+    transition: transform 0.3s, border-color 0.3s;
+    cursor: pointer;
+}
+
+#portada:hover {
+    transform: scale(1.05);
+}
+
+a[href="about.html"] #portada[alt*="Ferrari"]:hover {
+    border-color: #ff0000;
+}
+
+a[href="about.html"] #portada[alt*="Lamborghini"]:hover {
+    border-color: #d4af37;
+}
+
+blockquote {
+    font-style: italic;
+    color: #a0a0a0;
+    font-size: 20px;
+    margin: 40px 0;
+    border-left: 4px solid #ff0000;
+    border-right: 4px solid #d4af37;
+    padding: 10px 20px;
+    display: inline-block;
+}
+
+#separador-avion {
+    display: block;
+    margin-top: 20px;
+    max-width: 100px;
+}
+
+#favoritas {
+    background-color: #1a1a1a;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 500px;
+    border: 1px solid #333333;
+}
+
+#favoritas h3 {
+    color: #d4af37;
+    text-transform: uppercase;
+    font-size: 16px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+#favoritas a {
+    margin: 0 10px;
+    display: inline-block;
+}
+
+#favoritas img {
+    transition: transform 0.3s;
+}
+
+#favoritas img:hover {
+    transform: scale(1.1);
+}
+
+#favoritas p a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    display: block;
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+#favoritas p a:hover {
+    color: #ff0000;
+}
+
+#favoritas a[href="about.html"]:last-child {
+    text-decoration: none;
+    font-size: 20px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 38px;
+    }
+    
+    h2 {
+        font-size: 16px;
+    }
+
+    blockquote {
+        font-size: 18px;
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .nav li {
+        display: block;
+        margin: 0;
+    }
+
+    center {
+        padding: 20px 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    h2 {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+    #portada {
+        margin: 10px 0;
+        width: 100%;
+    }
+
+    blockquote {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    #favoritas {
+        padding: 20px 15px;
+        width: 100%;
+    }
+    .contenedor-trivia, .contenedor-resultado {
+        width: 100% !important;
+        padding: 20px !important;
+    }
+}

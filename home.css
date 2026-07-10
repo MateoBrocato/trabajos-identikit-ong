@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Copse&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+
+    background-image: url("./Imagenes/oceano\ fondo2.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+
+    font-family: Georgia, serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor{
+
+    width:360px;
+
+    padding:30px;
+
+    text-align:center;
+
+    background-color:rgba(0, 39, 97, 0.9);
+
+    border-radius:20px;
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+img{
+
+    width:120px;
+
+    border-radius:120px;
+
+    margin-bottom:15px;
+
+}
+
+h1{
+
+    color:white;
+
+    font-size:42px;
+
+    margin-bottom:10px;
+
+}
+
+h2{
+
+    color:#00e1ff;
+
+    font-size:22px;
+
+    margin-bottom:30px;
+
+}
+
+nav ul{
+
+    list-style:none;
+
+}
+
+nav li{
+
+    margin-bottom:18px;
+
+}
+
+nav a{
+
+    display:block;
+
+    width:220px;
+
+    margin:auto;
+
+    padding:15px;
+
+    background-color:white;
+
+    color:#001a42;
+
+    text-decoration:none;
+
+    border-radius:15px;
+
+    font-size:18px;
+
+    transition:0.3s;
+}
+
+nav a:hover{
+
+    background-color:#00aaff;
+
+    color:rgb(0, 0, 0);
+
+    transform:translateY(-2px);
+
+}

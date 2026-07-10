@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marea Limpia - Proyectos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Copse&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+        * { 
+            margin: 0;
+            padding: 0; 
+            box-sizing: border-box; 
+            vertical-align: top; 
+        }
+
+        body {
+            background-image: url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-family: "Roboto Condensed", sans-serif;
+            color: #0a192f;
+        }
+
+        a { text-decoration: none; color: inherit; }
+
+        header { 
+            background-color: #0a192f; 
+            position: sticky; 
+            top: 0; 
+            z-index: 100; 
+            padding: 10px 4%;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        nav li { 
+            display: inline-block; 
+        }
+
+        .nav-item {
+            color: #ffffff;
+            padding: 10px 24px;
+            border-radius: 30px;
+            font-family: "Copse", system-ui;
+            font-weight: 400;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.25s ease;
+        }
+
+        .nav-item:hover, .nav-item.activo { 
+            background-color: #0288d1; 
+            border-color: #4fc3f7;
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        main { 
+            flex: 1; 
+        }
+
+        .contenedor { 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            padding: 40px 4%; 
+        }
+
+        .seccion-oscura {
+            background-color: rgba(10, 25, 47, 0.92);
+            border-radius: 16px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .titulo-seccion-claro {
+            font-family: "Copse", system-ui;
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .subtitulo-seccion {
+            font-family: "Roboto Condensed", sans-serif;
+            font-size: 1.25rem;
+            text-align: center;
+            color: #0099ff;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            line-height: 1.5;
+        }
+
+        .cards-proyectos-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 35px;
+        }
+
+        .proyecto-card {
+            background-color: #0a192f;
+            border-radius: 16px;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 400px 1fr;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+            border: 1px solid rgba(2, 136, 209, 0.3);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .proyecto-card:hover {
+            transform: translateY(-5px);
+            border-color: #4fc3f7;
+        }
+
+        .proyecto-imagen-box {
+            position: relative;
+            height: 100%;
+            min-height: 300px;
+            overflow: hidden;
+        }
+
+        .proyecto-imagen-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .proyecto-card:hover .proyecto-imagen-box img {
+            transform: scale(1.05);
+        }
+
+        .proyecto-tag {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background-color: #0288d1;
+            color: #ffffff;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .proyecto-contenido {
+            padding: 35px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .proyecto-header h3 {
+            font-family: "Copse", system-ui;
+            font-size: 1.8rem;
+            color: #ffffff;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .proyecto-detalles {
+            font-family: "Roboto Condensed", sans-serif;
+            color: #b4c6ef;
+            font-size: 1.1rem;
+            line-height: 1.7;
+            margin-bottom: 25px;
+            text-align: justify;
+        }
+
+        .proyecto-detalles strong {
+            color: #ffffff;
+        }
+
+        .proyecto-meta {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            padding-top: 20px;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1rem;
+            color: #4fc3f7;
+            background-color: rgba(79, 195, 247, 0.08);
+            padding: 8px 16px;
+            border-radius: 8px;
+        }
+
+        .meta-item i {
+            font-size: 1.1rem;
+        }
+
+        .meta-counter {
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        .no-resultados {
+            text-align: center;
+            padding: 40px;
+            font-size: 1.3rem;
+            color: #b4c6ef;
+            display: none;
+        }
+
+        footer { 
+            background-color: #0a192f; 
+            color: #ffffff; 
+            padding: 50px 4% 30px; 
+            border-top: 4px solid #0288d1; 
+        }
+
+        .footer-grid { 
+            display: grid; 
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 40px; 
+            max-width: 1200px; 
+            margin: 0 auto 30px; 
+        }
+
+        .footer-col {
+            background-color: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(2, 136, 209, 0.3);
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        .footer-col h3 { 
+            font-family: "Copse", system-ui; 
+            color: #ffffff; 
+            margin-bottom: 16px; 
+            border-bottom: 2px solid #0288d1; 
+            padding-bottom: 8px; 
+            font-size: 1.3rem;
+        }
+
+        .footer-col p {
+            font-family: "Roboto Condensed", sans-serif; 
+            font-size: 1rem; 
+            line-height: 1.6;
+            color: #ffffff;
+        }
+
+        .footer-col ul { 
+            list-style: none; 
+        }
+
+        .footer-col ul li { 
+            display: block; 
+            margin-bottom: 10px;
+            font-family: "Roboto Condensed", sans-serif; 
+            font-size: 1.05rem;
+            color: #ffffff;
+        }
+
+        .footer-col ul li a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.2s;
+        }
+
+        .footer-col ul li a:hover { 
+            color: #4fc3f7; 
+            transform: translateX(4px);
+        }
+
+        .footer-info-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+            font-family: "Roboto Condensed", sans-serif;
+            font-size: 1rem;
+        }
+
+        .footer-info-item i {
+            color: #4fc3f7;
+            font-size: 1.1rem;
+            width: 20px;
+            text-align: center;
+        }
+
+        .footer-bottom { 
+            text-align: center; 
+            border-top: 1px solid rgba(2, 136, 209, 0.2); 
+            padding-top: 25px; 
+            font-family: "Roboto Condensed", sans-serif; 
+            font-size: 0.95rem; 
+            color: #ffffff; 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        @media (max-width: 992px) {
+            .proyecto-card { grid-template-columns: 1fr; }
+            .proyecto-imagen-box { height: 250px; min-height: auto; }
+        }
+
+        @media (max-width: 768px) {
+            nav ul { flex-direction: column; width: 100%; gap: 10px; }
+            nav li { width: 100%; }
+            .nav-item { justify-content: center; }
+            .footer-grid { grid-template-columns: 1fr; gap: 20px; }
+            .seccion-oscura { padding: 25px 20px; }
+            .proyecto-meta { flex-direction: column; gap: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="inicio.html" class="nav-item">Inicio</a></li>
+                <li><a href="conocenos.html" class="nav-item">Conocenos <i class="fa-solid fa-dolphin"></i></a></li>
+                <li><a href="proyectos.html" class="nav-item activo">Proyectos <i class="fa-solid fa-droplet"></i></a></li>
+                <li><a href="contacto.html" class="nav-item">Contacto</a></li>
+                <li><a href="donaciones.html" class="nav-item">Donar Acá <i class="fa-solid fa-heart"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="seccion-oscura">
+            <h2 class="titulo-seccion-claro">Nuestros proyectos en acción 🌊</h2>
+            <p class="subtitulo-seccion">Explorá aquellos proyectos que estamos llevando a cabo para cuidar, mejorar y mantener la biodiversidad marina de las costas Argentinas.</p>
+
+
+            <div class="cards-proyectos-grid" id="contenedorProyectos">
+                
+                <div class="proyecto-card" data-titulo="sos tortugas marinas">
+                    <div class="proyecto-imagen-box">
+                        <span class="proyecto-tag">Rescate de fauna🚑</span>
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=600&q=80" alt="S.O.S. Tortugas Marinas">
+                    </div>
+                    <div class="proyecto-contenido">
+                        <div class="proyecto-header">
+                            <h3>S.O.S. Tortugas Marinas <span class="emoji-animado">🐢</span></h3>
+                            <p class="proyecto-detalles">
+                                Llevamos adelante un programa de asistencia médica. Las tortugas marinas suelen confundir las bolsas plásticas con medusas (su principal alimento), provocando  obstrucciones digestivas. <strong>Nuestro equipo las asiste en terapia intensiva</strong>, monitorea su desintoxicación y realiza el seguimiento satelital una vez que regresan al océano completamente recuperadas.
+                            </p>
+                        </div>
+                        <div class="proyecto-meta">
+                            <div class="meta-item"><i class="fa-solid fa-heart-pulse"></i> Rescatadas: <span class="meta-counter" data-target="4850">4850</span></div>
+                            <div class="meta-item"><i class="fa-solid fa-kit-medical"></i> Clínicas en acción: 2</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="proyecto-card" data-titulo="arrecifes libres de plastico">
+                    <div class="proyecto-imagen-box">
+                        <span class="proyecto-tag">Limpieza Subaquatica 🧽🤿</span>
+                        <img src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=600&q=80" alt="Arrecifes Libres de Plástico">
+                    </div>
+                    <div class="proyecto-contenido">
+                        <div class="proyecto-header">
+                            <h3>Arrecifes Libres de Plástico <span class="emoji-animado">🐚</span></h3>
+                            <p class="proyecto-detalles">
+                                Las redes fantasma abandonadas por buques pesqueros destruyen ecosistemas enteros. Organizamos exploraciones semanales de buceo dedicadas exclusivamente a <strong>remover plásticos e hilos de nylon incrustados</strong> en los arrecifes rocosos y de coral. Todo el material recolectado es trasladado a plantas de reciclaje cooperativas para transformarlo en nuevos productos sustentables.
+                            </p>
+                        </div>
+                        <div class="proyecto-meta">
+                            <div class="meta-item"><i class="fa-solid fa-anchor"></i> Redes removidas: <span class="meta-counter" data-target="310">310</span> kg</div>
+                            <div class="meta-item"><i class="fa-solid fa-water"></i> Inmersiones por año: 120</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="proyecto-card" data-titulo="Desintoxicación de químicos">
+                    <div class="proyecto-imagen-box">
+                        <span class="proyecto-tag">Limpieza y purificación 🐬</span>
+                        <img src="https://images.unsplash.com/photo-1570481662006-a3a1374699e8?auto=format&fit=crop&w=600&q=80" alt="Desintoxicación de químicos">
+                    </div>
+                    <div class="proyecto-contenido">
+                        <div class="proyecto-header">
+                            <h3>Desintoxicaión de químicos <span class="emoji-animado">🦠</span></h3>
+                            <p class="proyecto-detalles">
+                                Utilizar organismos vivos para absorber o transformar los contaminantes químicos en elementos menos tóxicos. Existen bacterias y microalgas capaces de "comer" y disminuir derrames de petróleo o compuestos orgánicos. Lo que nos ayudará a purificar y mejorar miles de litros de agua para menor peligrosidad para los seres vivos.
+                                
+                            </p>
+                        </div>
+                        <div class="proyecto-meta">
+                            <div class="meta-item"><i class="fa-solid fa-satellite-dish"></i> Agua purificada: <span class="meta-counter" data-target="8">115.000 lts</span></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="no-resultados" id="noResultados">
+                No encontramos proyectos que coincidan con tu búsqueda 🔍 ¡Intentá con otra palabra!
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Marea Limpia</h3>
+                <p>Organización no gubernamental dedicada a la protección, rescate y conservación de la fauna marina y los ecosistemas acuáticos. Trabajamos por océanos más limpios y llenos de vida.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Navegación</h3>
+                <ul>
+                    <li><a href="inicio.html">Inicio</a></li>
+                    <li><a href="conocenos.html">Conocenos</a></li>
+                    <li><a href="proyectos.html">Proyectos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="donaciones.html">Donar</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contacto</h3>
+                <div class="footer-info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Mail: info@marealimpia.org</span>
+                </div>
+                <div class="footer-info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Ubicación: Mar del Plata, Argentina</span>
+                </div>
+                <div class="footer-info-item">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span>Instagram: @marealimpia_ok</span>
+                </div>
+                <div class="footer-info-item">
+                    <i class="fa-brands fa-x-twitter"></i>
+                    <span>X: @marealimpia_ok</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <i class="fa-regular fa-copyright"></i> <span>2026 Marea Limpia — Todos los derechos reservados.</span>
+        </div>
+    </footer>
+
+                
+</body>
+</html>

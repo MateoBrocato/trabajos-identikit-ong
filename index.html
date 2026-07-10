@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari vs Lamborghini</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/741/741407.png" type="image/png">
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .banner-rojo {
+            background-color: #ff0000;
+            width: 100vw;
+            position: center;
+            left: 50%;
+            right: 50%;
+            margin-left: -50vw;
+            margin-right: -50vw;
+            padding: 20px 0;
+            margin-bottom: 20px;
+        }
+        .banner-rojo h1 {
+            margin: 0;
+            color: #ffffff;
+        }
+        .contenedor-auto {
+            position: relative;
+            cursor: pointer;
+            display: inline-block;
+            width: 100%;
+        }
+        .tilde-verde {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: #28a745;
+            color: white;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+            z-index: 10;
+        }
+        .contenedor-auto.seleccionado .tilde-verde {
+            display: flex;
+        }
+    </style>
+</head>
+
+<body>
+
+    <ul class="nav">
+        <li><a href="identikit.html">Inicio</a></li>
+        <li><a href="about.html">Sobre mi</a></li>
+        <li><a href="tablas.html">Tabla</a></li>
+        <li><a href="trivia.html/trivia.html">Trivia</a></li>
+        <li><a href="lista.html">Lista</a></li>
+        <li><a href="playlist/playlist1.html">Playlist</a></li>
+    </ul>
+
+    <center>
+
+        <section id="principal">
+
+            <div class="banner-rojo">
+                <h1> Furia Italiana </h1>
+            </div>
+
+            <h2 style="text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px; max-width: 800px; margin: 20px auto; font-family: sans-serif; line-height: 1.6;"> 
+                Dos leyendas, un veredicto. Bienvenido al debate definitivo del automovilismo. Rojo Pasión o Negro y Oro. ¿De qué lado estás? 
+            </h2>
+
+            <div style="margin: 30px 0; display: flex; justify-content: center; gap: 20px; max-width: 900px;">
+                <div style="width: 45%; text-align: center;">
+                    <div class="contenedor-auto" onclick="this.classList.toggle('seleccionado')">
+                        <div class="tilde-verde">✓</div>
+                        <img src="./imagenes/Ferrari 1.jpg" alt="Ferrari LaFerrari" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px;">
+                    </div>
+                    <p style="color: #aaaaaa; font-size: 1rem; margin-top: 10px; line-height: 1.4; text-align: justify;">
+                        <strong>Ferrari:</strong> Fundada por Enzo Ferrari en 1939 con el fin de financiar su amada división de carreras de la Scuderia. Nacida directamente en los circuitos, se convirtió en el símbolo supremo del automovilismo deportivo mundial.
+                    </p>
+                </div>
+                <div style="width: 45%; text-align: center;">
+                    <div class="contenedor-auto" onclick="this.classList.toggle('seleccionado')">
+                        <div class="tilde-verde">✓</div>
+                        <img src="./imagenes/lamborghini 2.jpg" alt="Lamborghini Huracan" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px;">
+                    </div>
+                    <p style="color: #aaaaaa; font-size: 0.9rem; margin-top: 10px; line-height: 1.4; text-align: justify;">
+                        <strong>Lamborghini:</strong> Creada en 1963 por el fabricante de tractores Ferruccio Lamborghini, quien decidió construir el auto deportivo perfecto luego de una famosa discusión con el propio Enzo Ferrari sobre los embragues de sus máquinas.
+                    </p>
+                </div>
+            </div>
+
+            <blockquote>"Estamos para dejar una marca en el universo."</blockquote>
+
+            <div style="margin: 30px 0;">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/3cg8mhXPz2M" title="Ferrari vs Lamborghini" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="border-radius: 12px; border: 2px solid #333;"></iframe>
+            </div>
+
+        </section>
+
+        <section id="favoritas" style="margin-top: 40px; padding-bottom: 40px; max-width: 800px;">
+
+            <h3>Mis páginas favoritas:</h3>
+
+            <div style="display: flex; justify-content: center; align-items: center; gap: 25px; margin: 20px 0;">
+                
+                <a href="https://www.instagram.com/ferrari/" target="_blank">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Icono de instagram" width="45">
+                </a>
+
+                <a href="https://x.com/Ferrari?lang=es" target="_blank">
+                    <img src="https://cdn-icons-png.flaticon.com/512/5969/5969020.png" alt="Icono de X Twitter" width="45">
+                </a>
+
+                <a href="https://www.tiktok.com/@ferrari?lang=es" target="_blank">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" alt="Icono de tiktok" width="45">
+                </a>
+
+                <a href="https://ar.pinterest.com/ideas/ferrari/930852070301/" target="_blank">
+                    <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Icono de Pinterest" width="45">
+                </a>
+                
+            </div>
+
+            <div style="margin-top: 25px;">
+                <p style="margin-bottom: 5px;"><a href="about.html" style="text-decoration: none; font-weight: bold; font-size: 1.1rem;"> Conoce más sobre mí </a></p>
+                <a href="about.html" style="text-decoration: none; font-size: 1.5rem; color: #ff0000;"> ➔ </a>
+            </div>
+<div class="footer">
+        <p>Hecho por Brocato Mateo <br>
+            copyright 2026 &copy <br></p>
+    </div>
+        </section>
+
+    </center>
+
+</body>
+
+</html>

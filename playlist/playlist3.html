@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playlist - Parte 3</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/741/741407.png" type="image/png">
+    <link rel="stylesheet" href="../estilos.css">
+    <style>
+        .banner-rojo {
+            background-color: #ff0000;
+            width: 100vw;
+            position: center;
+            left: 50%;
+            right: 50%;
+            margin-left: -50vw;
+            margin-right: -50vw;
+            padding: 20px 0;
+            margin-bottom: 20px;
+        }
+        .banner-rojo h1 {
+            margin: 0;
+            color: #ffffff;
+            font-family: sans-serif;
+        }
+        .contenedor-playlist {
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+            border-left: 4px solid #ff0000;
+            text-align: left;
+        }
+        .lista-canciones {
+            margin: 20px 0;
+        }
+        .link-cancion {
+            text-decoration: none;
+            display: block;
+            margin-bottom: 12px;
+            transition: transform 0.2s ease;
+        }
+        .link-cancion:hover {
+            transform: scale(1.01);
+        }
+        .item-cancion {
+            background-color: #111111;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border: 1px solid #333;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.2s ease, border-color 0.2s ease;
+        }
+        .link-cancion:hover .item-cancion {
+            background-color: #151515;
+            border-color: #1db954; /* Verde Spotify */
+        }
+        .info-cancion {
+            font-family: sans-serif;
+        }
+        .titulo-track {
+            color: #ff0000;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin: 0 0 4px 0;
+        }
+        .artista-track {
+            color: #aaaaaa;
+            font-size: 0.9rem;
+            margin: 0;
+        }
+        .logo-spotify {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .duracion {
+            color: #777777;
+            font-size: 0.9rem;
+            font-family: monospace;
+        }
+        .controles-paginacion {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        .btn-paginacion {
+            display: inline-block;
+            background-color: #2b2b2b;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-family: sans-serif;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+        .btn-paginacion:hover {
+            background-color: #ff0000;
+        }
+        .btn-paginacion.activo {
+            background-color: #ff0000;
+            cursor: default;
+        }
+    </style>
+</head>
+
+<body>
+
+    <ul class="nav">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../about.html">Sobre mi</a></li>
+        <li><a href="../tablas.html">Tabla</a></li>
+        <li><a href="../trivia/trivia.html">Trivia</a></li>
+        <li><a href="../lista.html">Lista</a></li>
+        <li><a href="playlist1.html">Playlist</a></li>
+    </ul>
+
+    <center>
+        <section id="seccion-playlist">
+
+            <div class="banner-rojo">
+                <h1>Prende la Radio: Parte 3 de 4</h1>
+            </div>
+
+            <h2 style="text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px; max-width: 800px; margin: 20px auto; font-family: sans-serif; line-height: 1.6;"> 
+                Hacé click para abrir en Spotify. Hits mundiales, sofisticados y reconocidos que reflejan el estatus supremo de Ferrari.
+            </h2>
+
+            <div class="contenedor-playlist">
+                <h3 style="color: #ffffff; margin-top: 0; font-family: sans-serif; text-transform: uppercase; font-size: 1.1rem; border-bottom: 1px solid #333; padding-bottom: 10px;">- Temas Seleccionados -</h3>
+                
+                <div class="lista-canciones">
+                    <a href="https://open.spotify.com/intl-es/track/1AM8QdDFZMq6SrrqUnuQ9P?si=01062ab790a946cd" target="_blank" class="link-cancion">
+                        <div class="item-cancion">
+                            <div class="info-cancion">
+                                <p class="titulo-track">Feeling Good</p>
+                                <p class="artista-track">Michael Bublé</p>
+                            </div>
+                            <div class="logo-spotify">
+                                <span class="duracion">3:57</span>
+                                <img src="https://cdn-icons-png.flaticon.com/512/174/174872.png" alt="Spotify" width="20">
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="https://open.spotify.com/intl-es/track/3wuCCNCnBhJlwkIJTBZFiv?si=db109b5319e64153" target="_blank" class="link-cancion">
+                        <div class="item-cancion">
+                            <div class="info-cancion">
+                                <p class="titulo-track">They Don't Care About Us</p>
+                                <p class="artista-track">Michael Jackson</p>
+                            </div>
+                            <div class="logo-spotify">
+                                <span class="duracion">4:44</span>
+                                <img src="https://cdn-icons-png.flaticon.com/512/174/174872.png" alt="Spotify" width="20">
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="https://open.spotify.com/intl-es/track/6usohdchdzW9oML7VC4Uhk?si=9612317a8cad407e" target="_blank" class="link-cancion">
+                        <div class="item-cancion">
+                            <div class="info-cancion">
+                                <p class="titulo-track">Lose Control</p>
+                                <p class="artista-track">Teddy Swims</p>
+                            </div>
+                            <div class="logo-spotify">
+                                <span class="duracion">3:30</span>
+                                <img src="https://cdn-icons-png.flaticon.com/512/174/174872.png" alt="Spotify" width="20">
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="https://open.spotify.com/intl-es/track/0nJW01T7XtvILxQgC5J7Wh?si=a49ab34bf5094390" target="_blank" class="link-cancion">
+                        <div class="item-cancion">
+                            <div class="info-cancion">
+                                <p class="titulo-track">When I Was Your Man</p>
+                                <p class="artista-track">Bruno Mars</p>
+                            </div>
+                            <div class="logo-spotify">
+                                <span class="duracion">3:33</span>
+                                <img src="https://cdn-icons-png.flaticon.com/512/174/174872.png" alt="Spotify" width="20">
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="controles-paginacion">
+                <a href="playlist1.html" class="btn-paginacion">1</a>
+                <a href="playlist2.html" class="btn-paginacion">2</a>
+                <a href="playlist3.html" class="btn-paginacion activo">3</a>
+                <a href="playlist4.html" class="btn-paginacion">4</a>
+            </div>
+
+            <blockquote style="width: 80%; max-width: 800px; margin: 40px auto; box-sizing: border-box;">
+                "El sonido del motor es la melodía principal; la música es su fiel acompañante."
+            </blockquote>
+            <div class="footer">
+        <p>Hecho por Brocato Mateo <br>
+            copyright 2026 &copy <br></p>
+    </div>
+
+        </section>
+    </center>
+
+</body>
+
+</html>

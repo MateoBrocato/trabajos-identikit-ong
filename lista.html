@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Velocidad - Ferrari vs Lamborghini</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/741/741407.png" type="image/png">
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .banner-rojo {
+            background-color: #ff0000;
+            width: 100vw;
+            position: center;
+            left: 50%;
+            right: 50%;
+            margin-left: -50vw;
+            margin-right: -50vw;
+            padding: 20px 0;
+            margin-bottom: 20px;
+        }
+        .banner-rojo h1 {
+            margin: 0;
+            color: #ffffff;
+            font-family: sans-serif;
+        }
+        .contenedor-listas {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            max-width: 1000px;
+            margin: 40px auto;
+            text-align: left;
+        }
+        .columna-lista {
+            width: 45%;
+            background-color: #1a1a1a;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+            border-top: 4px solid #333;
+        }
+        .columna-lista.ferrari {
+            border-top-color: #ff0000;
+        }
+        .columna-lista.lamborghini {
+            border-top-color: #ffcc00;
+        }
+        .columna-lista h3 {
+            margin-top: 0;
+            font-size: 1.4rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .columna-lista.ferrari h3 { color: #ff0000; }
+        .columna-lista.lamborghini h3 { color: #ffcc00; }
+        
+        ol {
+            padding-left: 20px;
+            margin: 0;
+        }
+        li {
+            color: #ffffff;
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+            font-family: sans-serif;
+        }
+        li::marker {
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        .nombre-auto {
+            font-weight: bold;
+            color: #ffffff;
+            display: block;
+            margin-bottom: 4px;
+        }
+        .velocidad {
+            color: #28a745;
+            font-weight: bold;
+            font-size: 0.95rem;
+            display: inline-block;
+            margin-bottom: 6px;
+        }
+        .detalles {
+            color: #aaaaaa;
+            font-size: 0.85rem;
+            line-height: 1.4;
+            margin: 0;
+            text-align: justify;
+        }
+    </style>
+</head>
+
+<body>
+
+    <ul class="nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Sobre mi</a></li>
+        <li><a href="tablas.html">Tabla</a></li>
+        <li><a href="trivia.html/trivia.html">Trivia</a></li>
+        <li><a href="lista.html">Lista</a></li>
+        <li><a href="playlist/playlist1.html">Playlist</a></li>
+    </ul>
+
+    <center>
+        <section id="listas-velocidad">
+
+            <div class="banner-rojo">
+                <h1>Récords de Velocidad</h1>
+            </div>
+
+            <h2 style="text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px; max-width: 800px; margin: 20px auto; font-family: sans-serif; line-height: 1.6;"> 
+                Los 3 autos más rápidos de cada marca. Ingeniería diseñada para romper las leyes de la física.
+            </h2>
+
+            <div class="contenedor-listas">
+                
+                <div class="columna-lista ferrari">
+                    <h3>Top 3 Ferrari</h3>
+                    <ol>
+                        <li>
+                            <span class="nombre-auto">Ferrari LaFerrari</span>
+                            <span class="velocidad">Velocidad Máxima: 350 km/h</span>
+                            <p class="detalles">El legendario hiperdeportivo de Maranello (ciudad italiana) que marcó una efeméride. Combina un motor V12 atmosférico clásico de 800 CV con un motor eléctrico derivado del sistema KERS de la Fórmula 1.</p>
+                        </li>
+                        <li>
+                            <span class="nombre-auto">Ferrari SF90 XX Stradale</span>
+                            <span class="velocidad">Velocidad Máxima: 340 km/h</span>
+                            <span style="color: #777; font-size: 0.8rem; display:block;"></span>
+                            <p class="detalles">Es la versión más extremista y validada para la calle del SF90 tradicional. Cuenta con un motor V8 híbrido enchufable que genera unos monstruosos 1030 CV de potencia combinada.</p>
+                        </li>
+                        <li>
+                            <span class="nombre-auto">Ferrari Daytona SP3</span>
+                            <span class="velocidad">Velocidad Máxima: 340 km/h</span>
+                            <p class="detalles">Una obra de arte limitada perteneciente a la exclusiva serie "Icona". Equipa un glorioso motor V12 en posición central trasera que rinde tributo a los prototipos deportivos de los años 60.</p>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="columna-lista lamborghini">
+                    <h3>Top 3 Lamborghini</h3>
+                    <ol>
+                        <li>
+                            <span class="nombre-auto">Lamborghini Veneno</span>
+                            <span class="velocidad">Velocidad Máxima: 355 km/h</span>
+                            <p class="detalles">Creado para celebrar el 50 aniversario de la firma italiana. Con una aerodinámica inspirada directamente en los prototipos de carreras, su motor V12 de 6.5 litros empuja los límites de la marca.</p>
+                        </li>
+                        <li>
+                            <span class="nombre-auto">Lamborghini Revuelto</span>
+                            <span class="velocidad">Velocidad Máxima: 350 km/h</span>
+                            <p class="detalles">El heredero del Aventador y primer superdeportivo híbrido enchufable (HPEV) de la marca. Rompe la barrera de los 1000 caballos de fuerza uniendo tres motores eléctricos a un V12 purista.</p>
+                        </li>
+                        <li>
+                            <span class="nombre-auto">Lamborghini Centenario</span>
+                            <span class="velocidad">Velocidad Máxima: 350 km/h</span>
+                            <p class="detalles">Una edición extremadamente exclusiva construida como homenaje al nacimiento del fundador, Ferruccio Lamborghini. Su carrocería está íntegramente diseñada en fibra de carbono expuesta.</p>
+                        </li>
+                    </ol>
+                </div>
+
+            </div>
+
+            <blockquote style="width: 80%; max-width: 800px; margin: 20px auto; box-sizing: border-box;">
+                "La velocidad es una sensación hermosa, pero la aceleración te saca el aliento."
+            </blockquote>
+<div class="footer">
+        <p>Hecho por Brocato Mateo <br>
+            copyright 2026 &copy <br></p>
+    </div>
+        </section>
+    </center>
+
+</body>
+
+</html>

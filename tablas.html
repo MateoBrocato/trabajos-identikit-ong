@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla Comparativa</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/741/741407.png" type="image/png">
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .banner-rojo {
+            background-color: #ff0000;
+            width: 100vw;
+            position: center;
+            left: 50%;
+            right: 50%;
+            margin-left: -50vw;
+            margin-right: -50vw;
+            padding: 20px 0;
+            margin-bottom: 20px;
+        }
+        .banner-rojo h1 {
+            margin: 0;
+            color: #ffffff;
+            font-family: sans-serif;
+        }
+        .tabla-comparativa {
+            width: 90%;
+            max-width: 1000px;
+            border-collapse: collapse;
+            margin: 30px 0;
+            font-family: sans-serif;
+            background-color: #1a1a1a;
+            color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+        .tabla-comparativa th {
+            background-color: #2b2b2b;
+            color: #ff0000;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            padding: 15px;
+            border-bottom: 3px solid #ff0000;
+        }
+        .tabla-comparativa td {
+            padding: 15px;
+            border-bottom: 1px solid #333;
+            vertical-align: middle;
+        }
+        .tabla-comparativa tr:last-child td {
+            border-bottom: none;
+        }
+        .celda-auto {
+            text-align: center;
+            width: 35%;
+        }
+        .celda-auto img {
+            width: 100%;
+            max-width: 240px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 6px;
+            border: 1px solid #444;
+            margin-bottom: 8px;
+        }
+        .celda-auto strong {
+            display: block;
+            font-size: 1.1rem;
+            color: #ffffff;
+        }
+        .celda-categoria {
+            text-align: center;
+            font-weight: bold;
+            color: #aaaaaa;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            width: 30%;
+            background-color: #151515;
+            border-left: 1px solid #333;
+            border-right: 1px solid #333;
+        }
+        .info-tecnica {
+            font-size: 0.85rem;
+            color: #bbbbbb;
+            margin-top: 5px;
+            line-height: 1.3;
+        }
+    </style>
+</head>
+
+<body>
+
+    <ul class="nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Sobre mi</a></li>
+        <li><a href="tablas.html">Tabla</a></li>
+        <li><a href="trivia.html/trivia.html">Trivia</a></li>
+        <li><a href="lista.html">Lista</a></li>
+        <li><a href="playlist/playlist1.html">Playlist</a></li>
+    </ul>
+
+    <center>
+        <section id="tablas">
+
+            <div class="banner-rojo">
+                <h1>Comparativa de Leyendas</h1>
+            </div>
+
+            <h2 style="text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px; max-width: 800px; margin: 20px auto; font-family: sans-serif; line-height: 1.6;"> 
+                Frente a frente: Los modelos más icónicos que definen la eterna rivalidad entre las dos marcas.
+            </h2>
+
+            <table class="tabla-comparativa">
+                <thead>
+                    <tr>
+                        <th>Escudería Ferrari</th>
+                        <th>Segmento / Categoría</th>
+                        <th>Lamborghini Automobili</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                    <tr>
+                        <td class="celda-auto">
+                            <img src="./imagenes/Ferrari F8 tributo.jpg" alt="Ferrari F8 Tributo">
+                            <strong>Ferrari F8 Tributo</strong>
+                            <div class="info-tecnica">Motor V8 Twin-Turbo • 720 CV<br>0-100 km/h: 2.9s</div>
+                        </td>
+                        <td class="celda-categoria">
+                            Superdeportivos de Entrada<br>
+                            <span style="font-size: 0.75rem; font-weight: normal; color: #777;">Agilidad y Motor Central</span>
+                        </td>
+                        <td class="celda-auto">
+                            <img src="./imagenes/Lamborghini huracan.jpg" alt="Lamborghini Huracán">
+                            <strong>Lamborghini Huracán</strong>
+                            <div class="info-tecnica">Motor V10 Aspirado • 640 CV<br>0-100 km/h: 2.9s</div>
+                        </td>
+                    </tr>
+
+                    
+                    <tr>
+                        <td class="celda-auto">
+                            <img src="./imagenes/Ferrari 812 superfast" alt="Ferrari 812 Superfast">
+                            <strong>Ferrari 812 Superfast</strong>
+                            <div class="info-tecnica">Motor V12 Delantero • 800 CV<br>0-100 km/h: 2.9s</div>
+                        </td>
+                        <td class="celda-categoria">
+                            Los Monstruos V12<br>
+                            <span style="font-size: 0.75rem; font-weight: normal; color: #777;">Máxima Potencia Tradicional</span>
+                        </td>
+                        <td class="celda-auto">
+                            <img src="./imagenes/Lamborghini aventador.jpg" alt="Lamborghini Aventador">
+                            <strong>Lamborghini Aventador</strong>
+                            <div class="info-tecnica">Motor V12 Central • 770 CV<br>0-100 km/h: 2.8s</div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="celda-auto">
+                            <img src="./imagenes/Ferrari sf90 stradale.jpg" alt="Ferrari SF90 Stradale">
+                            <strong>Ferrari SF90 Stradale</strong>
+                            <div class="info-tecnica">V8 Híbrido Enchufable • 1000 CV<br>0-100 km/h: 2.5s</div>
+                        </td>
+                        <td class="celda-categoria">
+                            Hiperdeportivos Híbridos<br>
+                            <span style="font-size: 0.75rem; font-weight: normal; color: #777;">La Nueva Era Tecnológica</span>
+                        </td>
+                        <td class="celda-auto">
+                            <img src="./imagenes/lamborghini revuelto" alt="Lamborghini Revuelto">
+                            <strong>Lamborghini Revuelto</strong>
+                            <div class="info-tecnica">V12 Híbrido Enchufable • 1015 CV<br>0-100 km/h: 2.5s</div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <blockquote style="width: 80%; max-width: 800px; margin: 20px auto; box-sizing: border-box;">
+    "La aerodinámica es para fracasados que no saben fabricar motores." — Enzo Ferrari
+</blockquote>
+            <blockquote style="width: 80%; max-width: 800px; margin: 20px auto; box-sizing: border-box;">
+    "Nunca me planteé entrar en la industria automovilística, pero sabía que se podía construir un coche mejor." — Ferruccio Lamborghini
+</blockquote>
+<div class="footer">
+        <p>Hecho por Brocato Mateo <br>
+            copyright 2026 &copy <br></p>
+
+        </section>
+    </center>
+
+</body>
+
+</html>
